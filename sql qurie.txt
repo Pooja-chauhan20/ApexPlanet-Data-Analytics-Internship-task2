@@ -1,0 +1,21 @@
+1 product revenue
+
+SELECT Product, SUM(Total_Sales) as Total_Revenue
+FROM Cleaned_Dataset_Task1
+GROUP BY Product
+ORDER BY Total_Revenue DESC
+LIMIT 5;
+
+2 highest number of customer orders
+SELECT City, COUNT(Order_ID) as Total_Orders 
+FROM Sales_Dataset 
+GROUP BY City 
+ORDER BY Total_Orders DESC 
+LIMIT 3;
+
+3 total sales breakdown by category
+SELECT Category, AVG(Unit_Price) as Avg_Price, SUM(Total_Sales) as Total_Revenue
+FROM Sales_Dataset
+GROUP BY Category
+ORDER BY Total_Revenue DESC;
+
